@@ -1,0 +1,501 @@
+skills,interest,marks,career
+Java,Business,73,Marketing Manager
+Python,Science,66,AI Engineer
+Communication,Healthcare,68,Doctor
+Marketing,Finance,54,Marketing Manager
+C++,Education,95,Teacher
+Design,Technology,67,Graphic Designer
+Writing,Entertainment,74,Doctor
+C++,Entertainment,83,Financial Analyst
+Writing,Education,83,Teacher
+Writing,Sports,81,Graphic Designer
+C++,Sports,97,Data Scientist
+Machine Learning,Finance,66,AI Engineer
+Problem Solving,Art,66,Content Writer
+Finance,Business,86,Financial Analyst
+Java,Healthcare,55,Doctor
+Marketing,Art,89,Marketing Manager
+Machine Learning,Finance,65,AI Engineer
+Data Analysis,Technology,68,Doctor
+Marketing,Art,88,Marketing Manager
+Design,Education,61,Graphic Designer
+Communication,Entertainment,60,Graphic Designer
+Design,Art,75,Graphic Designer
+Marketing,Technology,77,Marketing Manager
+Data Analysis,Art,50,Marketing Manager
+Public Speaking,Science,77,Data Scientist
+Java,Technology,62,Graphic Designer
+Design,Entertainment,74,Graphic Designer
+Marketing,Art,93,Marketing Manager
+Problem Solving,Entertainment,98,Data Scientist
+Design,Science,64,Graphic Designer
+Problem Solving,Sports,75,Graphic Designer
+Communication,Technology,59,Data Scientist
+C++,Sports,91,Data Scientist
+C++,Education,77,Teacher
+Design,Finance,99,Graphic Designer
+Design,Business,61,Graphic Designer
+Public Speaking,Education,53,Teacher
+Marketing,Business,53,Marketing Manager
+Marketing,Art,90,Marketing Manager
+Python,Healthcare,57,AI Engineer
+Marketing,Sports,96,Marketing Manager
+Marketing,Healthcare,82,Doctor
+Marketing,Sports,61,Marketing Manager
+Writing,Science,82,Marketing Manager
+Writing,Education,72,Teacher
+Finance,Art,58,Financial Analyst
+Java,Science,92,Data Scientist
+Public Speaking,Business,85,Financial Analyst
+Public Speaking,Sports,73,Financial Analyst
+Finance,Education,85,Teacher
+Finance,Entertainment,96,Financial Analyst
+Python,Finance,91,AI Engineer
+Machine Learning,Education,79,AI Engineer
+Finance,Entertainment,99,Financial Analyst
+Python,Sports,62,AI Engineer
+Design,Science,52,Graphic Designer
+Design,Business,89,Graphic Designer
+Problem Solving,Entertainment,78,Marketing Manager
+Finance,Healthcare,80,Doctor
+Problem Solving,Art,57,AI Engineer
+Marketing,Business,92,Marketing Manager
+Writing,Entertainment,71,AI Engineer
+Writing,Business,65,Data Scientist
+Communication,Finance,81,Graphic Designer
+Machine Learning,Technology,55,AI Engineer
+Python,Art,100,AI Engineer
+Machine Learning,Entertainment,76,AI Engineer
+Communication,Sports,71,Business Analyst
+C++,Business,86,Data Scientist
+C++,Art,70,Doctor
+Public Speaking,Art,80,AI Engineer
+C++,Science,67,Data Scientist
+Writing,Entertainment,95,Data Scientist
+Marketing,Finance,72,Marketing Manager
+Writing,Business,60,Teacher
+Java,Art,96,Data Scientist
+Public Speaking,Business,69,Business Analyst
+Design,Science,79,Graphic Designer
+Communication,Healthcare,82,Doctor
+Design,Sports,75,Graphic Designer
+Java,Entertainment,97,Data Scientist
+Communication,Entertainment,96,Data Scientist
+Marketing,Finance,51,Marketing Manager
+Writing,Art,100,Data Scientist
+Communication,Entertainment,88,Data Scientist
+Problem Solving,Finance,52,Software Engineer
+Public Speaking,Art,56,AI Engineer
+Writing,Art,89,Data Scientist
+Finance,Sports,80,Financial Analyst
+Writing,Sports,57,Business Analyst
+C++,Business,68,AI Engineer
+Data Analysis,Science,51,Content Writer
+Communication,Entertainment,90,Data Scientist
+Python,Finance,59,AI Engineer
+Machine Learning,Business,75,AI Engineer
+Problem Solving,Technology,84,Teacher
+Python,Technology,56,AI Engineer
+Finance,Science,95,Financial Analyst
+Problem Solving,Sports,77,Data Scientist
+Data Analysis,Healthcare,86,Doctor
+Java,Entertainment,80,AI Engineer
+Writing,Business,97,Data Scientist
+Finance,Education,90,Teacher
+Machine Learning,Education,84,AI Engineer
+Data Analysis,Business,73,Graphic Designer
+Public Speaking,Education,55,Teacher
+Design,Technology,85,Graphic Designer
+Problem Solving,Science,85,Graphic Designer
+Python,Technology,95,AI Engineer
+Writing,Science,85,Graphic Designer
+Machine Learning,Entertainment,100,AI Engineer
+Finance,Technology,83,Financial Analyst
+Marketing,Sports,84,Marketing Manager
+Data Analysis,Business,59,Doctor
+Finance,Business,62,Financial Analyst
+Problem Solving,Sports,72,Teacher
+Python,Art,77,AI Engineer
+C++,Education,78,Teacher
+Design,Healthcare,83,Graphic Designer
+Problem Solving,Entertainment,70,AI Engineer
+Java,Technology,83,Graphic Designer
+Public Speaking,Education,88,Teacher
+Finance,Science,63,Financial Analyst
+C++,Business,80,Software Engineer
+Problem Solving,Education,74,Teacher
+Machine Learning,Science,65,AI Engineer
+Finance,Technology,62,Financial Analyst
+Writing,Education,68,Teacher
+C++,Entertainment,58,Graphic Designer
+Communication,Entertainment,72,Financial Analyst
+C++,Education,66,Teacher
+Machine Learning,Science,97,AI Engineer
+Python,Healthcare,86,AI Engineer
+Marketing,Art,63,Marketing Manager
+Java,Art,93,Data Scientist
+Problem Solving,Entertainment,85,Teacher
+C++,Art,85,Marketing Manager
+Design,Technology,68,Graphic Designer
+Python,Business,67,AI Engineer
+Java,Art,74,Doctor
+Finance,Entertainment,65,Financial Analyst
+Design,Finance,54,Graphic Designer
+Machine Learning,Sports,85,AI Engineer
+Data Analysis,Entertainment,100,Data Scientist
+Finance,Science,57,Financial Analyst
+Marketing,Finance,91,Marketing Manager
+Data Analysis,Science,86,Data Scientist
+Data Analysis,Technology,63,Teacher
+Design,Entertainment,87,Graphic Designer
+Public Speaking,Healthcare,75,Doctor
+Marketing,Technology,73,Marketing Manager
+Finance,Entertainment,82,Financial Analyst
+Marketing,Finance,87,Marketing Manager
+Writing,Education,54,Teacher
+Writing,Business,76,Doctor
+Python,Entertainment,67,AI Engineer
+Design,Science,69,Graphic Designer
+Communication,Art,94,Data Scientist
+C++,Science,56,Graphic Designer
+Writing,Sports,54,AI Engineer
+Marketing,Sports,58,Marketing Manager
+Java,Technology,61,Doctor
+Writing,Entertainment,87,Data Scientist
+Design,Sports,92,Graphic Designer
+Communication,Entertainment,78,Doctor
+Communication,Science,82,Marketing Manager
+Writing,Science,74,Software Engineer
+Design,Science,93,Graphic Designer
+C++,Entertainment,71,Doctor
+Public Speaking,Entertainment,63,Financial Analyst
+Communication,Science,53,Data Scientist
+Communication,Sports,87,Data Scientist
+Data Analysis,Sports,78,Doctor
+Problem Solving,Sports,89,Data Scientist
+Design,Business,92,Graphic Designer
+Communication,Business,60,Business Analyst
+Machine Learning,Art,87,AI Engineer
+Public Speaking,Entertainment,50,Business Analyst
+Writing,Art,78,Business Analyst
+Public Speaking,Business,95,Data Scientist
+C++,Entertainment,84,Doctor
+Design,Healthcare,67,Graphic Designer
+Finance,Sports,94,Financial Analyst
+Java,Healthcare,85,Doctor
+Problem Solving,Entertainment,62,AI Engineer
+Python,Art,69,AI Engineer
+Design,Sports,64,Graphic Designer
+Problem Solving,Business,73,Financial Analyst
+Finance,Finance,53,Financial Analyst
+Finance,Healthcare,96,Doctor
+Machine Learning,Art,81,AI Engineer
+Design,Technology,92,Graphic Designer
+Writing,Business,97,Data Scientist
+Machine Learning,Education,60,AI Engineer
+Public Speaking,Entertainment,74,Business Analyst
+Data Analysis,Finance,99,Data Scientist
+Finance,Technology,86,Financial Analyst
+Finance,Sports,75,Financial Analyst
+Writing,Entertainment,96,Data Scientist
+Data Analysis,Entertainment,96,Data Scientist
+C++,Sports,85,Doctor
+Data Analysis,Business,89,Data Scientist
+Data Analysis,Education,55,Teacher
+C++,Entertainment,55,Data Scientist
+Design,Sports,56,Graphic Designer
+C++,Business,97,Data Scientist
+Data Analysis,Healthcare,73,Doctor
+Finance,Sports,62,Financial Analyst
+C++,Technology,51,Financial Analyst
+Problem Solving,Healthcare,52,Doctor
+Machine Learning,Science,54,AI Engineer
+Writing,Sports,83,Software Engineer
+Data Analysis,Entertainment,65,AI Engineer
+Machine Learning,Art,89,AI Engineer
+Python,Technology,58,AI Engineer
+C++,Sports,79,Marketing Manager
+Data Analysis,Entertainment,91,Data Scientist
+Public Speaking,Science,57,Software Engineer
+Python,Finance,56,AI Engineer
+Problem Solving,Education,62,Teacher
+Writing,Business,97,Data Scientist
+Machine Learning,Education,65,AI Engineer
+Machine Learning,Technology,94,AI Engineer
+Finance,Finance,94,Financial Analyst
+Java,Business,79,Marketing Manager
+Java,Science,50,Doctor
+C++,Science,71,Software Engineer
+Java,Sports,91,Data Scientist
+Python,Healthcare,62,AI Engineer
+Communication,Healthcare,67,Doctor
+C++,Business,84,Teacher
+Python,Education,68,AI Engineer
+Writing,Entertainment,62,Financial Analyst
+Data Analysis,Education,78,Teacher
+Marketing,Entertainment,95,Marketing Manager
+Communication,Entertainment,99,Data Scientist
+Machine Learning,Education,68,AI Engineer
+Data Analysis,Art,95,Data Scientist
+Writing,Entertainment,100,Data Scientist
+Design,Education,56,Graphic Designer
+Communication,Healthcare,68,Doctor
+Public Speaking,Sports,77,Marketing Manager
+Marketing,Education,78,Teacher
+C++,Technology,71,Marketing Manager
+Problem Solving,Technology,89,Data Scientist
+Machine Learning,Entertainment,76,AI Engineer
+Marketing,Finance,65,Marketing Manager
+Marketing,Healthcare,91,Doctor
+Machine Learning,Art,99,AI Engineer
+Communication,Business,84,Graphic Designer
+Communication,Education,72,Teacher
+Data Analysis,Sports,78,Content Writer
+Python,Entertainment,89,AI Engineer
+Design,Business,51,Graphic Designer
+Writing,Healthcare,98,Doctor
+Design,Finance,77,Graphic Designer
+Java,Education,57,Teacher
+Communication,Business,63,Doctor
+Marketing,Entertainment,96,Marketing Manager
+Finance,Art,98,Financial Analyst
+Data Analysis,Finance,85,Content Writer
+C++,Science,64,Business Analyst
+Public Speaking,Art,82,Software Engineer
+Machine Learning,Healthcare,99,AI Engineer
+Writing,Education,88,Teacher
+Finance,Sports,64,Financial Analyst
+Data Analysis,Science,85,Content Writer
+Java,Business,99,Data Scientist
+Writing,Education,68,Teacher
+Finance,Healthcare,94,Doctor
+Marketing,Sports,53,Marketing Manager
+Communication,Finance,55,Teacher
+Python,Science,69,AI Engineer
+C++,Technology,85,Financial Analyst
+Communication,Art,59,Teacher
+C++,Technology,92,Data Scientist
+Problem Solving,Entertainment,75,AI Engineer
+Marketing,Business,77,Marketing Manager
+Java,Healthcare,63,Doctor
+Java,Art,53,Graphic Designer
+Machine Learning,Sports,87,AI Engineer
+Machine Learning,Entertainment,54,AI Engineer
+Java,Business,71,Marketing Manager
+Python,Sports,92,AI Engineer
+Communication,Science,97,Data Scientist
+Problem Solving,Sports,76,AI Engineer
+C++,Technology,71,Business Analyst
+Finance,Art,63,Financial Analyst
+Problem Solving,Business,54,Financial Analyst
+Problem Solving,Healthcare,94,Doctor
+Problem Solving,Education,65,Teacher
+Machine Learning,Science,98,AI Engineer
+Design,Healthcare,83,Graphic Designer
+Finance,Healthcare,82,Doctor
+Python,Business,54,AI Engineer
+Problem Solving,Business,60,Software Engineer
+Public Speaking,Healthcare,79,Doctor
+Data Analysis,Education,84,Teacher
+Marketing,Entertainment,55,Marketing Manager
+C++,Art,66,Data Scientist
+Finance,Finance,83,Financial Analyst
+Machine Learning,Education,76,AI Engineer
+Marketing,Education,78,Teacher
+Writing,Science,67,Financial Analyst
+Problem Solving,Science,53,Teacher
+Machine Learning,Art,91,AI Engineer
+Communication,Technology,95,Data Scientist
+Java,Art,80,Financial Analyst
+Writing,Healthcare,96,Doctor
+Public Speaking,Finance,61,Marketing Manager
+Communication,Finance,77,Business Analyst
+Public Speaking,Sports,89,Data Scientist
+Communication,Business,65,Business Analyst
+Problem Solving,Healthcare,56,Doctor
+Writing,Science,90,Data Scientist
+Problem Solving,Science,69,Business Analyst
+C++,Art,67,Software Engineer
+Data Analysis,Art,94,Data Scientist
+Data Analysis,Entertainment,99,Data Scientist
+Data Analysis,Technology,97,Data Scientist
+C++,Entertainment,79,Content Writer
+Finance,Sports,67,Financial Analyst
+C++,Business,73,Financial Analyst
+Data Analysis,Entertainment,57,Data Scientist
+C++,Science,90,Data Scientist
+C++,Entertainment,64,Financial Analyst
+Python,Science,59,AI Engineer
+Problem Solving,Sports,66,Financial Analyst
+Python,Healthcare,100,AI Engineer
+Java,Finance,90,Data Scientist
+Java,Healthcare,51,Doctor
+Marketing,Healthcare,73,Doctor
+C++,Art,93,Data Scientist
+Machine Learning,Healthcare,53,AI Engineer
+Problem Solving,Technology,82,Marketing Manager
+Python,Art,51,AI Engineer
+Data Analysis,Art,99,Data Scientist
+Marketing,Healthcare,73,Doctor
+Finance,Technology,66,Financial Analyst
+Communication,Healthcare,95,Doctor
+Writing,Science,63,Data Scientist
+Finance,Entertainment,58,Financial Analyst
+Public Speaking,Sports,50,Business Analyst
+Problem Solving,Business,99,Data Scientist
+Finance,Sports,63,Financial Analyst
+Marketing,Finance,99,Marketing Manager
+Communication,Sports,58,Content Writer
+Python,Healthcare,82,AI Engineer
+Marketing,Business,71,Marketing Manager
+Java,Technology,73,Teacher
+Public Speaking,Healthcare,53,Doctor
+Data Analysis,Finance,97,Data Scientist
+Data Analysis,Entertainment,97,Data Scientist
+Communication,Entertainment,62,Data Scientist
+Data Analysis,Education,99,Teacher
+Data Analysis,Business,87,Data Scientist
+Design,Finance,65,Graphic Designer
+Machine Learning,Entertainment,57,AI Engineer
+Python,Education,85,AI Engineer
+Writing,Technology,51,Content Writer
+Writing,Education,82,Teacher
+Machine Learning,Education,80,AI Engineer
+Public Speaking,Education,74,Teacher
+Problem Solving,Finance,71,Teacher
+Problem Solving,Business,90,Data Scientist
+Data Analysis,Finance,93,Data Scientist
+Problem Solving,Business,74,Marketing Manager
+Machine Learning,Sports,53,AI Engineer
+Java,Technology,91,Data Scientist
+Problem Solving,Healthcare,79,Doctor
+Java,Finance,91,Data Scientist
+Public Speaking,Sports,80,Marketing Manager
+C++,Art,58,Graphic Designer
+Data Analysis,Healthcare,64,Doctor
+Java,Technology,81,AI Engineer
+Finance,Science,64,Financial Analyst
+Marketing,Entertainment,74,Marketing Manager
+Public Speaking,Art,73,Content Writer
+Marketing,Science,75,Marketing Manager
+C++,Education,88,Teacher
+Marketing,Business,96,Marketing Manager
+Communication,Finance,83,AI Engineer
+Finance,Sports,79,Financial Analyst
+Java,Sports,100,Data Scientist
+Machine Learning,Education,86,AI Engineer
+Marketing,Sports,60,Marketing Manager
+Problem Solving,Sports,99,Data Scientist
+Design,Finance,77,Graphic Designer
+Java,Science,70,Teacher
+Machine Learning,Education,98,AI Engineer
+Public Speaking,Art,59,Content Writer
+Writing,Education,84,Teacher
+Design,Art,52,Graphic Designer
+Public Speaking,Art,67,Data Scientist
+Problem Solving,Sports,56,Doctor
+Design,Finance,66,Graphic Designer
+Public Speaking,Healthcare,67,Doctor
+Communication,Art,65,Data Scientist
+Python,Sports,78,AI Engineer
+Finance,Technology,96,Financial Analyst
+Problem Solving,Business,82,Content Writer
+Design,Science,100,Graphic Designer
+Finance,Science,92,Financial Analyst
+Public Speaking,Technology,78,Data Scientist
+Data Analysis,Sports,66,Marketing Manager
+Finance,Science,54,Financial Analyst
+Problem Solving,Sports,62,Marketing Manager
+Marketing,Finance,60,Marketing Manager
+C++,Technology,83,Business Analyst
+Python,Business,76,AI Engineer
+Communication,Education,94,Teacher
+Problem Solving,Business,64,AI Engineer
+Marketing,Art,79,Marketing Manager
+Marketing,Business,89,Marketing Manager
+Marketing,Education,79,Teacher
+Data Analysis,Finance,85,Business Analyst
+Communication,Sports,91,Data Scientist
+Data Analysis,Science,95,Data Scientist
+Marketing,Finance,97,Marketing Manager
+Communication,Technology,53,Content Writer
+Java,Sports,59,Software Engineer
+Writing,Finance,81,Data Scientist
+Machine Learning,Education,67,AI Engineer
+Marketing,Education,78,Teacher
+Writing,Art,90,Data Scientist
+Java,Sports,55,Financial Analyst
+Finance,Finance,57,Financial Analyst
+Communication,Healthcare,95,Doctor
+Public Speaking,Entertainment,98,Data Scientist
+C++,Art,91,Data Scientist
+Communication,Sports,95,Data Scientist
+Problem Solving,Art,74,Graphic Designer
+Marketing,Technology,64,Marketing Manager
+Finance,Science,91,Financial Analyst
+C++,Business,72,Teacher
+Design,Art,71,Graphic Designer
+Java,Sports,59,AI Engineer
+Public Speaking,Education,79,Teacher
+Communication,Business,77,Doctor
+Data Analysis,Business,85,Financial Analyst
+Writing,Finance,88,Data Scientist
+Machine Learning,Art,77,AI Engineer
+Machine Learning,Art,50,AI Engineer
+Java,Art,59,Marketing Manager
+Machine Learning,Art,96,AI Engineer
+Finance,Healthcare,86,Doctor
+Finance,Art,66,Financial Analyst
+C++,Healthcare,90,Doctor
+Python,Sports,76,AI Engineer
+C++,Business,55,Graphic Designer
+Java,Art,58,Doctor
+Java,Sports,95,Data Scientist
+Finance,Entertainment,91,Financial Analyst
+Public Speaking,Finance,71,Marketing Manager
+Design,Science,63,Graphic Designer
+Java,Business,73,Software Engineer
+Python,Technology,81,AI Engineer
+C++,Science,76,Financial Analyst
+Python,Healthcare,53,AI Engineer
+Public Speaking,Entertainment,56,Business Analyst
+Java,Science,58,Content Writer
+Data Analysis,Healthcare,79,Doctor
+Problem Solving,Science,94,Data Scientist
+Writing,Technology,83,Software Engineer
+Marketing,Healthcare,87,Doctor
+Writing,Healthcare,88,Doctor
+C++,Entertainment,71,Graphic Designer
+Finance,Education,78,Teacher
+Java,Finance,51,Doctor
+Public Speaking,Business,53,Data Scientist
+Communication,Science,75,Business Analyst
+Public Speaking,Science,97,Data Scientist
+C++,Healthcare,73,Doctor
+Problem Solving,Entertainment,55,Data Scientist
+Public Speaking,Sports,99,Data Scientist
+Problem Solving,Healthcare,86,Doctor
+Machine Learning,Education,71,AI Engineer
+Machine Learning,Science,100,AI Engineer
+Design,Education,57,Graphic Designer
+Writing,Technology,86,Data Scientist
+Machine Learning,Technology,57,AI Engineer
+Finance,Healthcare,72,Doctor
+Communication,Technology,65,Doctor
+Public Speaking,Finance,95,Data Scientist
+Python,Education,71,AI Engineer
+Communication,Art,59,Business Analyst
+Data Analysis,Healthcare,79,Doctor
+Public Speaking,Entertainment,94,Data Scientist
+Data Analysis,Healthcare,88,Doctor
+Writing,Education,67,Teacher
+Finance,Entertainment,53,Financial Analyst
+Python,Healthcare,85,AI Engineer
+Java,Technology,61,Data Scientist
+Public Speaking,Finance,56,Software Engineer
+Java,Technology,76,Financial Analyst
+Design,Education,67,Graphic Designer
+Data Analysis,Entertainment,67,Business Analyst
+Finance,Education,66,Teacher
+Java,Healthcare,61,Doctor
+Public Speaking,Business,51,Software Engineer
