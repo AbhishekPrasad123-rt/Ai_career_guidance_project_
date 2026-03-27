@@ -1,12 +1,6 @@
 # importing library for load the dataset 
 
-import pandas as pd # panda is python library that are used to preprocessing and cleaning the data
-
-# Read the csv file using pandas 
-
-career_data = pd.read_csv("career_guidance_dataset_500_rows.csv" )
-
-df= career_data
+ 
 
 # head() Method print first five row of the data 
 
